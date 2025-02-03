@@ -30,6 +30,10 @@ PRODUCT_AAPT_PREF_CONFIG := xxxhdpi
 # Overlays
 DEVICE_PACKAGE_OVERLAYS += $(LOCAL_PATH)/overlay
 
+# Sensors
+PRODUCT_COPY_FILES += \
+    $(DEVICE_PATH)/configs/sensors/hals.conf:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/hals.conf
+
 # Path to current tree
 DEVICE_PATH := device/samsung/p3s
 
