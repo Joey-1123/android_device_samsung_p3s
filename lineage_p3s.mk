@@ -24,16 +24,11 @@ $(call inherit-product, device/samsung/p3s/device.mk)
 ## Boot Animation
 TARGET_BOOT_ANIMATION_RES := 1440
 
-## Inherit some common Pixel Experience stuff
+## Inherit some common LineageOS stuff
 $(call inherit-product, vendor/lineage/config/common_full_phone.mk)
 
 ## Enable updating of APEXes
 $(call inherit-product, $(SRC_TARGET_DIR)/product/updatable_apex.mk)
-
-# Matrixx
-MATRIXX_CHIPSET := exynos2100
-MATRIXX_BATTERY := 5000mAh
-MATRIXX_DISPLAY := 1440x3200
 
 ## Device identifier, this must come after all inclusions
 PRODUCT_NAME := lineage_p3s
